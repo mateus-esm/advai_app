@@ -50,7 +50,7 @@ export default function Chat() {
       {/* Chat Container */}
       <div className="flex-1 overflow-hidden">
         <iframe
-          src="https://www.monitora.chat/shared/SKSA4Y"
+          src="https://monitora.chat/shared/R7NB71"
           width="100%"
           height="100%"
           style={{ border: "none" }}
