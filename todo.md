@@ -47,3 +47,9 @@
 ## Deployment
 - [ ] Criar checkpoint do projeto
 - [ ] Preparar para publicação
+
+
+## Correções e Bugs
+- [x] Corrigir página branca em branco (problema de renderização)
+- [x] Verificar importações de componentes Dialog
+- [x] Validar roteamento e redirecionamento

@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { APP_LOGO, BRAND_NAME, PRIMARY_COLOR, SECONDARY_COLOR } from "@/const";
+import { APP_LOGO, BRAND_NAME } from "@/const";
 import { ArrowLeft, LogOut } from "lucide-react";
 import { useAuth } from "@/_core/hooks/useAuth";
 import { useLocation } from "wouter";
@@ -23,7 +23,7 @@ export default function CRM() {
       <header className="border-b border-gray-200 bg-white px-6 py-4 flex items-center justify-between">
         <div className="flex items-center gap-3">
           <img src={APP_LOGO} alt={BRAND_NAME} className="h-8 w-auto" />
-          <h1 className="text-xl font-bold" style={{ color: SECONDARY_COLOR }}>
+          <h1 className="text-xl font-bold text-secondary">
             CRM Solo Ventures
           </h1>
         </div>

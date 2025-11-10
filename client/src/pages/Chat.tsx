@@ -32,14 +32,7 @@ export default function Chat() {
         <div className="flex items-center gap-4">
           <a
             href="/crm"
-            className="text-sm font-medium px-4 py-2 rounded-lg transition-all"
-            style={{ color: PRIMARY_COLOR }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.backgroundColor = "#FFF5E6";
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.backgroundColor = "transparent";
-            }}
+            className="text-sm font-medium px-4 py-2 rounded-lg transition-all text-primary hover:bg-orange-50"
           >
             CRM
           </a>
@@ -69,17 +62,7 @@ export default function Chat() {
       {/* Floating Support Button */}
       <button
         onClick={() => setSupportOpen(true)}
-        className="fixed bottom-6 right-6 rounded-full shadow-lg hover:shadow-xl transition-all p-4 z-40"
-        style={{
-          backgroundColor: PRIMARY_COLOR,
-          color: "white",
-        }}
-        onMouseEnter={(e) => {
-          e.currentTarget.style.transform = "scale(1.1)";
-        }}
-        onMouseLeave={(e) => {
-          e.currentTarget.style.transform = "scale(1)";
-        }}
+        className="fixed bottom-6 right-6 rounded-full shadow-lg hover:shadow-xl transition-all p-4 z-40 bg-primary text-primary-foreground hover:scale-110"
         title="Suporte"
       >
         <MessageCircle size={24} />

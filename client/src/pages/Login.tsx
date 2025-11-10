@@ -16,15 +16,15 @@ export default function Login() {
         </div>
 
         {/* Título */}
-        <h1 className="text-3xl font-bold mb-2" style={{ color: SECONDARY_COLOR }}>
+        <h1 className="text-3xl font-bold mb-2 text-secondary">
           AdvAI
         </h1>
-        <p className="text-lg mb-8" style={{ color: SECONDARY_COLOR }}>
+        <p className="text-lg mb-8 text-secondary">
           Assistente Jurídico do Dr. Walter Inglez
         </p>
 
         {/* Subtexto */}
-        <div className="flex items-center justify-center gap-2 mb-12" style={{ color: PRIMARY_COLOR }}>
+        <div className="flex items-center justify-center gap-2 mb-12 text-primary">
           <span>Powered by {BRAND_NAME}</span>
           <Zap size={18} />
         </div>
@@ -39,17 +39,7 @@ export default function Login() {
           onClick={() => {
             window.location.href = getLoginUrl();
           }}
-          className="w-full py-6 text-lg font-semibold rounded-lg transition-all"
-          style={{
-            backgroundColor: PRIMARY_COLOR,
-            color: "white",
-          }}
-          onMouseEnter={(e) => {
-            e.currentTarget.style.opacity = "0.9";
-          }}
-          onMouseLeave={(e) => {
-            e.currentTarget.style.opacity = "1";
-          }}
+          className="w-full py-6 text-lg font-semibold rounded-lg transition-all bg-primary text-primary-foreground hover:opacity-90"
         >
           Acessar Portal
         </Button>

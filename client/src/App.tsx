@@ -26,10 +26,11 @@ function ProtectedRoute({ component: Component }: { component: React.ComponentTy
 function Router() {
   return (
     <Switch>
+      <Route path={"/"} component={Login} />
       <Route path={"/login"} component={Login} />
       <Route path={"/chat"} component={() => <ProtectedRoute component={Chat} />} />
       <Route path={"/crm"} component={() => <ProtectedRoute component={CRM} />} />
-      <Route path={"/:rest*"} component={NotFound} />
+      <Route component={NotFound} />
     </Switch>
   );
 }
