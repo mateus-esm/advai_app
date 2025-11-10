@@ -19,9 +19,9 @@ export default function Support() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-white">
+    <div className="h-screen flex flex-col bg-white overflow-hidden">
       {/* Header */}
-      <header className="border-b border-gray-200 bg-white px-6 py-4 flex items-center justify-between">
+      <header className="flex-shrink-0 border-b border-gray-200 bg-white px-6 py-4 flex items-center justify-between">
         <div className="flex items-center gap-3">
           <img src={APP_LOGO} alt={BRAND_NAME} className="h-10 w-auto" />
           <h1 className="text-xl font-bold text-secondary">Suporte - AdvAI</h1>
@@ -47,8 +47,8 @@ export default function Support() {
         </div>
       </header>
 
-      {/* Support Container */}
-      <div className="flex-1 overflow-hidden">
+      {/* Support Container - Full Height */}
+      <div className="flex-1 overflow-hidden w-full">
         <iframe
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; camera *; microphone *"
           src="https://share.jestor.fun/mateussmaia/b37d578b5487f00f0e3fcfaa17e11177"
@@ -57,7 +57,7 @@ export default function Support() {
           frameBorder="0"
           allowFullScreen
           title="Jestor Support Form"
-          style={{ display: "block" }}
+          style={{ display: "block", margin: 0, padding: 0 }}
         />
       </div>
 

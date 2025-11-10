@@ -62,3 +62,11 @@
 - [x] Adicionar footer Solo Ventures em todas as páginas
 - [x] Adicionar botão WhatsApp com mensagem pré-definida
 - [x] Ajustar layout e responsividade das páginas
+
+
+## Melhorias dos Embeds
+- [x] Aumentar tamanho do iframe CRM para ocupar mais espaço
+- [x] Remover barras de rolagem desnecessárias do CRM
+- [x] Aumentar tamanho do iframe Suporte para ocupar mais espaço
+- [x] Remover barras de rolagem desnecessárias do Suporte
+- [x] Testar responsividade dos embeds
