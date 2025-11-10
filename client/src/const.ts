@@ -1,8 +1,14 @@
 export { COOKIE_NAME, ONE_YEAR_MS } from "@shared/const";
 
-export const APP_TITLE = import.meta.env.VITE_APP_TITLE || "App";
+// Solo Ventures Branding
+export const BRAND_NAME = "Solo Ventures";
+export const PRIMARY_COLOR = "#FF7A00"; // Solar Orange
+export const SECONDARY_COLOR = "#101010"; // Deep Black
+export const ACCENT_COLOR = "#F2F2F2"; // Soft Gray
 
-export const APP_LOGO = "https://placehold.co/128x128/E1E7EF/1F2937?text=App";
+export const APP_TITLE = import.meta.env.VITE_APP_TITLE || "AdvAI - Powered by Solo Ventures";
+
+export const APP_LOGO = "/solo-ventures-logo.png";
 
 // Generate login URL at runtime so redirect URI reflects the current origin.
 export const getLoginUrl = () => {
