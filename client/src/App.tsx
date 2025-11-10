@@ -5,8 +5,9 @@ import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
 import { ThemeProvider } from "./contexts/ThemeContext";
 import Login from "./pages/Login";
-import Chat from "./pages/Chat";
+import Home from "./pages/Home";
 import CRM from "./pages/CRM";
+import Support from "./pages/Support";
 import { useAuth } from "./_core/hooks/useAuth";
 
 function ProtectedRoute({ component: Component }: { component: React.ComponentType }) {
@@ -26,10 +27,10 @@ function ProtectedRoute({ component: Component }: { component: React.ComponentTy
 function Router() {
   return (
     <Switch>
-      <Route path={"/"} component={Login} />
       <Route path={"/login"} component={Login} />
-      <Route path={"/chat"} component={() => <ProtectedRoute component={Chat} />} />
+      <Route path={"/"} component={() => <ProtectedRoute component={Home} />} />
       <Route path={"/crm"} component={() => <ProtectedRoute component={CRM} />} />
+      <Route path={"/support"} component={() => <ProtectedRoute component={Support} />} />
       <Route component={NotFound} />
     </Switch>
   );

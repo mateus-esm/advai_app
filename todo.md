@@ -45,7 +45,7 @@
 - [ ] Testar botão de suporte flutuante
 
 ## Deployment
-- [ ] Criar checkpoint do projeto
+- [ ] Criar checkpoint do projeto corrigido
 - [ ] Preparar para publicação
 
 
@@ -53,3 +53,12 @@
 - [x] Corrigir página branca em branco (problema de renderização)
 - [x] Verificar importações de componentes Dialog
 - [x] Validar roteamento e redirecionamento
+
+## Reestruturação do Portal
+- [x] Criar página inicial com 3 botões (Chat, CRM, Suporte)
+- [x] Implementar redirecionamento para chat (https://www.monitora.chat/shared/SKSA4Y)
+- [x] Criar página de CRM com iframe Jestor
+- [x] Criar página de Suporte com iframe Jestor
+- [x] Adicionar footer Solo Ventures em todas as páginas
+- [x] Adicionar botão WhatsApp com mensagem pré-definida
+- [x] Ajustar layout e responsividade das páginas

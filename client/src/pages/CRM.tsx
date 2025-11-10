@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import Footer from "@/components/Footer";
 import { APP_LOGO, BRAND_NAME } from "@/const";
 import { ArrowLeft, LogOut } from "lucide-react";
 import { useAuth } from "@/_core/hooks/useAuth";
@@ -13,29 +14,27 @@ export default function CRM() {
     setLocation("/login");
   };
 
-  const handleBackToChat = () => {
-    setLocation("/chat");
+  const handleBackToHome = () => {
+    setLocation("/");
   };
 
   return (
-    <div className="h-screen flex flex-col bg-white">
+    <div className="min-h-screen flex flex-col bg-white">
       {/* Header */}
       <header className="border-b border-gray-200 bg-white px-6 py-4 flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <img src={APP_LOGO} alt={BRAND_NAME} className="h-8 w-auto" />
-          <h1 className="text-xl font-bold text-secondary">
-            CRM Solo Ventures
-          </h1>
+          <img src={APP_LOGO} alt={BRAND_NAME} className="h-10 w-auto" />
+          <h1 className="text-xl font-bold text-secondary">CRM Solo Ventures</h1>
         </div>
         <div className="flex items-center gap-4">
           <Button
             variant="outline"
             size="sm"
-            onClick={handleBackToChat}
+            onClick={handleBackToHome}
             className="text-gray-600"
           >
             <ArrowLeft size={18} className="mr-2" />
-            Voltar para Chat
+            Voltar
           </Button>
           <Button
             variant="ghost"
@@ -58,13 +57,12 @@ export default function CRM() {
           frameBorder="0"
           allowFullScreen
           title="Jestor CRM"
+          style={{ display: "block" }}
         />
       </div>
 
-      {/* Powered by Footer */}
-      <div className="border-t border-gray-200 bg-gray-50 px-6 py-3 text-center text-xs text-gray-500">
-        © 2025 {BRAND_NAME} — Powering Intelligent Operations ⚡
-      </div>
+      {/* Footer */}
+      <Footer />
     </div>
   );
 }
