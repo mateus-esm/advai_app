@@ -53,7 +53,7 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {/* Chat Button */}
             <a
-              href="https://www.monitora.chat/shared/SKSA4Y"
+              href="https://monitora.chat/shared/R7NB71"
               target="_blank"
               rel="noopener noreferrer"
               className="group"
